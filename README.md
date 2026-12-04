@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Mumamod Al Amine
 
-<!--
-**alamine-dev/alamine-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science and Artificial Intelligence student at Teesside University London, focused on designing structured software systems, relational databases, intelligent applications.
 
-Here are some ideas to get you started:
+Technical Skills and Current Focus
+* Systems Design and Modelling: UML (Use Case, Sequence, Class, ERD), MoSCoW requirements analysis, UI/UX wireframing
+* Databases: SQL Server, relational schema design, T-SQL querying, data manipulation
+* Computing and AI: Problem solving, data protection, ethical/responsible AI awareness
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Coursework and Projects
+* System Design and SQL Portfolio (LSD1012-N): Designing a 2030 application architecture using UML models, compliance/EDI analysis, a relational SQL Server database.
+
+Areas I'm Actively Developing
+* Machine learning workflows, model deployment, cloud-based software engineering
+* Advanced database optimisation, secure backend design
+
+Connect With Me
+* GitHub: https://github.com/alamine-dev
