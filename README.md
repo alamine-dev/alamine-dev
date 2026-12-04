@@ -15,4 +15,5 @@ Areas I'm Actively Developing
 * Advanced database optimisation, secure backend design
 
 Connect With Me
-* LinkedIn: https://www.linkedin.com/in/mumamod-al-amine
+* LinkedIn: https://www.linkedin.com/in/mumamod-al-amine-2a0617338
+
