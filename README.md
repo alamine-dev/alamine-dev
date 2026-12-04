@@ -15,4 +15,4 @@ Areas I'm Actively Developing
 * Advanced database optimisation, secure backend design
 
 Connect With Me
-* GitHub: https://github.com/alamine-dev
+* LinkedIn: https://www.linkedin.com/in/mumamod-al-amine
